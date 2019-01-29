@@ -1,7 +1,7 @@
 # Sorting machine
-  ## designers: Team 1
-  ## Clients: users: 
-  ## bangle manufacture as keepers:
+  ## Designers: Team 1
+  ## Clients: 
+  ## Users: Bangle manufacture as keepers
 
   ## Questions such as.
 
@@ -20,3 +20,32 @@
   Based on the thickness of the bangles|bangles should be at thickness of 1cm
   Based on the cost of other sorting machine in the market|Cost of the machine should lie within the range of 3000-4000
   Based on the other products in the market|machine should sort at least 5 bangles per minute
+
+
+
+
+
+
+
+
+
+  ## Revised problem definition(VERSION 1.2)
+
+  Design a bangle sorting machine which should sort and store bangle of 3 colors and 3 size ,and should be with in the 
+  given dimension and work continuously for minimum 3 hours per day with AC as power source .It should be automatic 
+  affordable and portable.
+
+
+  ## Establishing function
+
+  1. it should sense the different colors.
+  1. it should detect different size of bangles.
+  1. machine should store the sorted bangles of same color and same size at same place.
+
+
+  ## Revised problem definition(VERSION 1.3)
+
+  Design a bangle sorting machine which should sort the bangle of 3 different colors and 3 different size and should store 
+  the sorted bangle of same color and same size at same place.machine should be within the given dimension and work 
+  continuously for minimum 3 hours with AC as power source it should be automatic affordable and portable.
+
