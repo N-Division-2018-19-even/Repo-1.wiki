@@ -6,7 +6,7 @@
 3|servo motor|to mechanically move the given components|
 4|12v adapter|to give power supply|https://howtomechatronics.com/projects/arduino-color-sorter-project/
 5|size sensor|to sort different sizes|https://www.instructables.com/id/Self-sorting-Wooden-Coin-Bank/
-6|mechanical gears|to move the parts|
+6|mechanical gears|to move the different parts|
 7|jumper wires|to connect components|
 
 ## Cost estimation for the existing solution:
