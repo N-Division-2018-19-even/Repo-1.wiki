@@ -1,4 +1,4 @@
-Information collected by various sources:
+## Information collected by various sources:
 Sl.no|components or parts|mechanism/working principle identified|links
 -|-
 1|arduino pro mini|micro controller|  
@@ -8,3 +8,7 @@ Sl.no|components or parts|mechanism/working principle identified|links
 5|size sensor|to sort different sizes|
 6|mechanical gears|to move the parts|
 7|jumper wires|to connect components|
+
+## Cost estimation for the existing solution:
+There are no color sorting machines avaliable for sale they all are specified in something(seed,notes or coins)
+and they all cost above 6000/-
