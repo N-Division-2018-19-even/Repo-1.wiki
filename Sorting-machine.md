@@ -1,4 +1,3 @@
-# Sorting machine
   ## Designers: Team 1
   ## Clients: 
   ## Users: Bangle manufacture as keepers
