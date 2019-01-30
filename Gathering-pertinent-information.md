@@ -1,6 +1,6 @@
 ## Information collected by various sources:
 | Sl.no |components or parts | mechanism/working principle identified | links |
-| :---: | :----------------- | ------------------------------------: | :--- |
+| :---: | :-----------------: | :------------------------------------: | :---:|
 1|arduino pro mini|micro controller|  https://www.youtube.com/watch?v=pEQDG7iNwKY&feature=youtu.be
 2|color sensor TCS 3200|detecting colors|
 3|servo motor|to mechanically move the given components|
