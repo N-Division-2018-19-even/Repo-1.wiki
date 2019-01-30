@@ -52,8 +52,12 @@ Sort and store|1|1|1|***|3
 ## Revised Problem definition(VERSION 1.1)
 ### Design a bangle sorting machine which should sort and store the bangles and it should be automatic,affordable and portable.
 
-
-
+# Identify the constraints:
+1. machine should sort the bangles of the 3 colors
+1. machine should sort the bangles of 3 sizes
+1. machine should not exceed the given dimensions  (1.5 ft,1.5 ft,1.5 ft)
+1. machine should work continuously 3 hours per day
+1. machine should work on AC
 
 
 
