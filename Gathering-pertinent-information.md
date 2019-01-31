@@ -1,3 +1,4 @@
+### The need statement given to us is sorting machine which should sort different colors and sizes.As per the information we got from different websites of internet we got know that there are sorting machines which sort the different colors,but we didn't find any sorting machine related to the size sorting. As we are here to explore the new things, a project of designing sorting machine which sorts the objects based on both colors and sizes.
 ## Information collected by various sources:
 | Sl.no |components/parts | mechanism/working principle identified | links |
 | :---: | :-----------------: | :------------------------------------: | :---:|
