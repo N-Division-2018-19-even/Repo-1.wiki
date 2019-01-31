@@ -1,17 +1,17 @@
   ## Designers: Team 1
   ## Clients: 
-  ## Users: Bangle manufacture as keepers
+  ## Users: Bangle manufactures and shop keepers.
+|Questions|Answers|Category|
+|---------|-------|--------|
+|How much can it cost?|it can around 3500 to 4000.|constraints|
+How many colors of bangles should be sorted?|3 colors(red,blue & green).|constraints
+How many size of bangles should be sorted?|3 sizes(bangles with different diameters).|constraints
+What is the maximum dimension of the machine expected?|1.5 ft * 1.5 ft * 1.5 ft|constraints
+On which power source should the machine work on?|the user is ready to supply AC|constraints
+How many hours you are going to use it per day?|3 hours continuously per day|objective
+Who are going to use it?|Bangle manufactures and shop keepers|objective
+What should be the machine made up of?|it should be rigid|objective
 
-  ## Questions such as.
-
-  1. How much can it cost?
-  1. How many column of bangles should be sorted?
-  1. How many size of bangles should be sorted?
-  1. What is the maximum dimension of the machine expected?
-  1. On which power source should the machine work on?
-  1. How many hours you are going to use it per day?
-  1. Who are going to use it?
-  1. What should be the machine made up of?
   ## Information through basic survey and customer interaction
 
   Observation and from lit.survey|requirement
