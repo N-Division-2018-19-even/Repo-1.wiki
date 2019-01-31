@@ -3,15 +3,15 @@
   ## Users: Bangle manufactures and shop keepers.
 |Questions|Answers|Category|
 |---------|-------|--------|
-|How much can it cost?|it can around 3500 to 4000.|constraints|
+How many hours you are going to use it per day?|3 hours continuously per day|objectives
+Who are going to use it?|Bangle manufactures and shop keepers|objectives
+What should be the machine made up of?|it should be rigid|objectives
 where should machine store the sorted bangles?|machine should store the sorted bangles of same color and same size at same place.|functions
 How many colors of bangles should be sorted?|3 colors(red,blue & green).|functions
 How many size of bangles should be sorted?|3 sizes(bangles with different diameters).|functions
 What is the maximum dimension of the machine expected?|1.5 ft * 1.5 ft * 1.5 ft|constraints
 On which power source should the machine work on?|the user is ready to supply AC|constraints
-How many hours you are going to use it per day?|3 hours continuously per day|objectives
-Who are going to use it?|Bangle manufactures and shop keepers|objectives
-What should be the machine made up of?|it should be rigid|objectives
+|How much can it cost?|it can around 3500 to 4000.|constraints|
 
   ## Information through basic survey and customer interaction
 
