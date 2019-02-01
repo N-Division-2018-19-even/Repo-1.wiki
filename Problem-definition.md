@@ -15,6 +15,7 @@
 How many hours you are going to use it per day?|3 hours continuously per day|Constraints
 what more feature do you like to add?|the machine should indicate completion of the process| functions
 Dose the machine is safe to use for workers of all age groups|Safe to use|Objective
+What should be the weight of the machine|It should be approximate 1-2 kg|objective 
 Who are going to use it?|Bangle manufactures and shop keepers|objectives
 What should be the machine made up of?|it should be rigid|objectives
 where should machine store the sorted bangles?|machine should store the sorted bangles of same color and same size at same place.|functions
@@ -53,10 +54,10 @@ Portable|0|0|***|0|0
 Sort|1|1|1|***|3
 
 ## Rank the objectives in order of decreasing value of importance and the list is 
-1.Sort
-2.Automatic
-3.Affordable
-4.Portable
+1. Sort
+2. Automatic
+3. Affordable
+4. Portable
 
 ### Based on the information through interaction with clients,initial survey problem definition can be given as below:
 
