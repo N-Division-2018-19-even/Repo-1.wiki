@@ -61,29 +61,29 @@ A geared DC Motor has a gear assembly attached to the motor. The speed of motor 
 ****4.Color Sensor****
 * The colors within the scanned color range are then detected. Scan function Color sensors operate according to the energetic reflection principle, whereby the partial spectra of red, green and blue are evaluated separately.The switching output is activated if the color values are within the defined tolerance range.
 	
-[2]![download 2](https://user-images.githubusercontent.com/46948960/51990680-8f266880-24cf-11e9-9a28-7fca0cd5f331.jpg)
+![download 2](https://user-images.githubusercontent.com/46948960/51990680-8f266880-24cf-11e9-9a28-7fca0cd5f331.jpg)
 
 ****5.Servo Motors****
 * A servo consisits of a motor(DC or AC),a potentiometer,gear assembly and a controlling circuit.
 * A servo motor is an electrical device which can push or rotate an object with precision.
 
-[3]![download 1](https://user-images.githubusercontent.com/46948960/51990656-86ce2d80-24cf-11e9-9ff8-d9cb7341029a.jpg)
+![download 1](https://user-images.githubusercontent.com/46948960/51990656-86ce2d80-24cf-11e9-9ff8-d9cb7341029a.jpg)
 
 ****6.Actuators****
 * An actuator is a motor that converts energy into torque which than moves or controls a mechanism or a sysytem into which it has been incorporated.
 * An actuator typically runs on electirc or pressure.
 
-[4]![download](https://user-images.githubusercontent.com/46948960/51993918-c0099c00-24d5-11e9-8f07-7351aa4f0b86.jpg)
+![download](https://user-images.githubusercontent.com/46948960/51993918-c0099c00-24d5-11e9-8f07-7351aa4f0b86.jpg)
 
 ****7.Battery****
 * A battery works on the oxidation and reduction reaction of an electrolyte with metals. ... As a result of the oxidation reaction, one electrode gets negatively charged called cathode and due to the reduction reaction, another electrode gets positively charged called anode.
 
-[5]![download 3](https://user-images.githubusercontent.com/46948960/51992074-5fc52b00-24d2-11e9-89b9-83f0ee42b594.jpg)
+![download 3](https://user-images.githubusercontent.com/46948960/51992074-5fc52b00-24d2-11e9-89b9-83f0ee42b594.jpg)
 
 ****8.Breadboard****
 * A breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate.
 
-[6]![download 5](https://user-images.githubusercontent.com/46948960/52073604-ed297d80-25ad-11e9-8970-4f88180f9f11.jpg)
+![download 5](https://user-images.githubusercontent.com/46948960/52073604-ed297d80-25ad-11e9-8970-4f88180f9f11.jpg)
 
 
 ## Cost estimation for the existing solution:
