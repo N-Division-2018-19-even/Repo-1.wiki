@@ -7,7 +7,7 @@ There are some sorting machines available with sort only different color like se
 Color Sorter's working principle is according to the difference of the optical properties of the material, use photoelectric detection technology automatic sorting the heterochromatic granule from raw material.
 
 ## Image of existing solution:
-![](![](![color_sorter](https://user-images.githubusercontent.com/46945742/52101993-137a0800-2604-11e9-8a0a-ada216e860fb.jpg)
+(![color_sorter](https://user-images.githubusercontent.com/46945742/52101993-137a0800-2604-11e9-8a0a-ada216e860fb.jpg)
 
 ## Information collected by various sources:
 | Sl.no |components/parts | mechanism/working principle identified | links |
