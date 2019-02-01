@@ -1,21 +1,29 @@
-  ## Designers: Team 1 
-               Prajwal Megalamani
-               Vandana Hegde
-               Sachin Sannayik
-               Vibha Nayak
-  ## Clients: Sanjeev kavale
-  ## Users: Bangle manufactures and shop keepers.
+ ## Need statement
+   In a cargo warehouse there is a need of sorting different bangles of different size and colors. The warehouse manager 
+   is wishing to automate this process
+ ## Designers: Team 1 
+ ###  Prajwal Megalamani [1473]
+ ### Vandana Hegde [1404]
+ ###  Sachin Sannayik [1445]
+ ### Vibha Nayak [1409]
+ ## Clients: Sanjeev kavale
+ ## Users: Bangle manufactures and shop keepers.
+   
+  
 |Questions|Answers|Category|
 |---------|-------|--------|
 How many hours you are going to use it per day?|3 hours continuously per day|Constraints
 what more feature do you like to add?|the machine should indicate completion of the process| functions
+Dose the machine is safe to use for workers of all age groups|Safe to use|Objective
 Who are going to use it?|Bangle manufactures and shop keepers|objectives
 What should be the machine made up of?|it should be rigid|objectives
 where should machine store the sorted bangles?|machine should store the sorted bangles of same color and same size at same place.|functions
 How many colors of bangles should be sorted?|3 colors(red,blue & green).|constraints
 How many size of bangles should be sorted?|3 sizes(bangles with different diameters).|constraints
 What is the maximum dimension of the machine expected?|1.5 ft * 1.5 ft * 1.5 ft|constraints
-On which power source should the machine work on?|the machine should work on electric supply|constraints
+On which power source should the machine work on?|the machine should work on electric supply|functions
+Should it be semi-automatic or automatic?|It should be automatic|function
+Whether it should be color sensitive or size sensitive?|it should sense both color and size|Function  
 |How much can it cost?|it can around 3500 to 4000.|objective|
 
   ## Information through basic survey and customer interaction
@@ -32,20 +40,20 @@ On which power source should the machine work on?|the machine should work on ele
 1.Machine should be easy to use(Automatic).
 2.Machine must be affordable.
 3.Machine must be portable.
-4.Machine should be able to sort and store the bangles.
+4.Machine should be able to sort bangles.
 
 ## Prioritize the identified design objectives
 
 
-| Goals | Automatic | Affordable | Portable | Sort and store | score |
+| Goals | Automatic | Affordable | Portable | Sort| score |
 | :---: | :-------- | :--------- | :------- | :------------- | :---- |
 Automatic|***|1|1|0|2
 Affordable|0|***|1|0|1
 Portable|0|0|***|0|0
-Sort and store|1|1|1|***|3
+Sort|1|1|1|***|3
 
 ## Rank the objectives in order of decreasing value of importance and the list is 
-1.Sort and store
+1.Sort
 2.Automatic
 3.Affordable
 4.Portable
@@ -61,7 +69,6 @@ Sort and store|1|1|1|***|3
 1. machine should sort the bangles of 3 sizes
 1. machine should not exceed the given dimensions  (1.5 ft,1.5 ft,1.5 ft)
 1. machine should work continuously 3 hours per day
-1. machine should work on electric supply
 
 
 
@@ -76,6 +83,7 @@ Sort and store|1|1|1|***|3
 
   1. it should sense the different colors.
   1. it should detect different size of bangles.
+  1. it should work on electric supply.
   1. machine should store the sorted bangles of same color and same size at same place.
 
 
@@ -83,5 +91,5 @@ Sort and store|1|1|1|***|3
 
   Design a bangle sorting machine which should sort the bangle of 3 different colors and 3 different size and should store 
   the sorted bangle of same color and same size at same place.machine should be within the given dimension and work 
-  continuously for minimum 3 hours with AC as power source it should be automatic affordable and portable.
+  continuously for  3 hours with electric supply. It should be automatic affordable and portable.
 
