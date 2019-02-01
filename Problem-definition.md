@@ -17,7 +17,7 @@ what more feature do you like to add?|the machine should indicate completion of 
 Dose the machine is safe to use for workers of all age groups|Safe to use|Objective
 What should be the weight of the machine|It should be approximate 1-2 kg|objective 
 Who are going to use it?|Bangle manufactures and shop keepers|objectives
-What should be the machine made up of?|it should be rigid|objectives
+Whether the machine should be rugged in nature?|Yes,it should be rigid|objectives
 where should machine store the sorted bangles?|machine should store the sorted bangles of same color and same size at same place.|functions
 How many colors of bangles should be sorted?|3 colors(red,blue & green).|constraints
 How many size of bangles should be sorted?|3 sizes(bangles with different diameters).|constraints
