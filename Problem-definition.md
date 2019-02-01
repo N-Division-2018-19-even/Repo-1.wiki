@@ -7,7 +7,8 @@
   ## Users: Bangle manufactures and shop keepers.
 |Questions|Answers|Category|
 |---------|-------|--------|
-How many hours you are going to use it per day?|3 hours continuously per day|objectives
+How many hours you are going to use it per day?|3 hours continuously per day|Constraints
+what more feature do you like to add?|the machine should indicate completion of the process| functions
 Who are going to use it?|Bangle manufactures and shop keepers|objectives
 What should be the machine made up of?|it should be rigid|objectives
 where should machine store the sorted bangles?|machine should store the sorted bangles of same color and same size at same place.|functions
@@ -60,7 +61,7 @@ Sort and store|1|1|1|***|3
 1. machine should sort the bangles of 3 sizes
 1. machine should not exceed the given dimensions  (1.5 ft,1.5 ft,1.5 ft)
 1. machine should work continuously 3 hours per day
-1. machine should work on AC
+1. machine should work on electric supply
 
 
 
