@@ -1,7 +1,8 @@
-  ## Designers: Prajwal Megalamani
-                Vandana Hegde
-                Sachin Sannayik
-                Vibha Nayak
+  ## Designers: Team 1 
+               ##Prajwal Megalamani
+               ##Vandana Hegde
+               ##Sachin Sannayik
+               ##Vibha Nayak
   ## Clients: Sanjeev kavale
   ## Users: Bangle manufactures and shop keepers.
 |Questions|Answers|Category|
