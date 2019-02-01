@@ -40,14 +40,14 @@ Jumping wire[[2]](https://user-images.githubusercontent.com/46950879/52070773-99
 
 ![jumping wire](https://user-images.githubusercontent.com/46950879/52070773-99b43100-25a7-11e9-8f47-0f97270893aa.PNG)
 
-## 4.DC Geared motor:
+## 3.DC Geared motor:
 A geared DC Motor has a gear assembly attached to the motor. The speed of motor is counted in terms of rotations of the shaft per minute and is termed as RPM .The gear assembly helps in increasing the torque and reducing the speed. Using the correct combination of gears in a gear motor, its speed can be reduced to any desirable figure. This concept where gears reduce the speed of the vehicle but increase its torque is known as gear reduction.[30]. A coil of wire with a current running through it generates an electromagnetic field aligned with the center of the coil. The direction and magnitude of the magnetic field produced by the coil can be changed with the direction and magnitude of the current flowing through it. A simple DC motor has a stationary set of magnets in the stator and an armature with one or more windings of insulated wire wrapped around a soft iron core that concentrates the magnetic field. The windings usually have multiple turns around the core, and in large motors there can be several parallel current paths. The ends of the wire winding are connected to a commutator. The commutator allows each armature coil to be energized in turn and connects the rotating coils with the external power supply through brushes.                                   
 
 DC motor[[4]](https://user-images.githubusercontent.com/46950879/52071806-c10bfd80-25a9-11e9-9715-0966c8674cb4.png)
                   
 ![image](https://user-images.githubusercontent.com/46950879/52071806-c10bfd80-25a9-11e9-9715-0966c8674cb4.png)
 
-## 7.Sensors:
+## 4.Sensors:
 In the industrial and automation world, machines need sensors to provide them with the required information to execute a proper operation. A lot of sensors can be added to different robots to increase their adaptability. We see a lot of collaborative robots having integrated force torque sensors and cameras in order to have a better perspective on their operations and also to provide the safest workspace. This made us think it would be a good thing to enumerate the different sensors that can be integrated into a robotic cell. 
 
 ## Cost estimation for the existing solution:
