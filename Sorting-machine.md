@@ -39,11 +39,11 @@ Affordable|0|***|1|0|1
 Portable|0|0|***|0|0
 Sort and store|1|1|1|***|3
 
-## Rank the objectives in order of decreasing value of importance and the list is .
-1. Sort and store.
-1. Automatic.
-1. Affordable.
-1. Portable.
+## Rank the objectives in order of decreasing value of importance and the list is 
+1.Sort and store
+2.Automatic
+3.Affordable
+4.Portable
 
 ### Based on the information through interaction with clients,initial survey problem definition can be given as below:
 
