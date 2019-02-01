@@ -38,10 +38,10 @@ Whether it should be color sensitive or size sensitive?|it should sense both col
 
 
 ## List of design objectives:-
-1.Machine should be easy to use(Automatic).
-2.Machine must be affordable.
-3.Machine must be portable.
-4.Machine should be able to sort bangles.
+1. Machine should be easy to use(Automatic).
+2. Machine must be affordable.
+3. Machine must be portable.
+4. Machine should be able to sort bangles.
 
 ## Prioritize the identified design objectives
 
