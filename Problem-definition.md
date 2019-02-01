@@ -12,20 +12,21 @@
   
 |Questions|Answers|Category|
 |---------|-------|--------|
-How many hours you are going to use it per day?|3 hours continuously per day|Constraints
-what more feature do you like to add?|the machine should indicate completion of the process| functions
+|How much can it cost?|it can around 3500 to 4000.|objective|
 Dose the machine is safe to use for workers of all age groups|Safe to use|Objective
 What should be the weight of the machine|It should be approximate 1-2 kg|objective 
-Who are going to use it?|Bangle manufactures and shop keepers|objectives
-Whether the machine should be rugged in nature?|Yes,it should be rigid|objectives
-where should machine store the sorted bangles?|machine should store the sorted bangles of same color and same size at same place.|functions
-How many colors of bangles should be sorted?|3 colors(red,blue & green).|constraints
-How many size of bangles should be sorted?|3 sizes(bangles with different diameters).|constraints
-What is the maximum dimension of the machine expected?|1.5 ft * 1.5 ft * 1.5 ft|constraints
-On which power source should the machine work on?|the machine should work on electric supply|functions
+Who are going to use it?|Bangle manufactures and shop keepers|objective
+Whether the machine should be rugged in nature?|Yes,it should be rigid|objective
+How many colors of bangles should be sorted?|3 colors(red,blue & green).|constraint
+How many size of bangles should be sorted?|3 sizes(bangles with different diameters).|constraint
+What is the maximum dimension of the machine expected?|1.5 ft * 1.5 ft * 1.5 ft|constraint
+How many hours you are going to use it per day?|3 hours continuously per day|Constraint
+what more feature do you like to add?|the machine should indicate completion of the process| function
+where should machine store the sorted bangles?|machine should store the sorted bangles of same color and same size at same place.|function
+On which power source should the machine work on?|the machine should work on electric supply|function
 Should it be semi-automatic or automatic?|It should be automatic|function
-Whether it should be color sensitive or size sensitive?|it should sense both color and size|Function  
-|How much can it cost?|it can around 3500 to 4000.|objective|
+Whether it should be color sensitive or size sensitive?|it should sense both color and size|Function
+
 
   ## Information through basic survey and customer interaction
 
