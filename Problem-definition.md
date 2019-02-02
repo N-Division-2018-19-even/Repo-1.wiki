@@ -12,7 +12,7 @@
   
 |Questions|Answers|Category|
 |---------|-------|--------|
-|How much can it cost?|it can around 3500 to 4000.|objective|
+|How much it costs?|it should be affordable|objective|
 Dose the machine is safe to use for workers of all age groups|Safe to use|Objective
 What should be the weight of the machine|It should be approximate 1-2 kg|objective 
 Who are going to use it?|Bangle manufactures and shop keepers|objective
