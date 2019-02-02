@@ -34,7 +34,7 @@ Whether it should be color sensitive or size sensitive?|it should sense both col
   -|-
   Based on the thickness of the bangles|bangles should be at thickness of 1cm
   Based on the cost of other sorting machine in the market|Cost of the machine should lie within the range of 3000-4000
-  Based on the other products in the market|machine should sort at least 5 bangles per minute
+  Based on the other products in the market|machine should sort at least 2 bangles per minute
 
 
 
