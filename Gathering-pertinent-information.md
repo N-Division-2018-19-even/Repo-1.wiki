@@ -30,9 +30,9 @@ Color Sorter's working principle is according to the difference of the optical p
 2|color sensor TCS 3200|detecting colors|
 3|servo motor|to mechanically move the given components|
 4|12v adapter|to give power supply|https://howtomechatronics.com/projects/arduino-color-sorter-project/
-5|size sensor|to sort different sizes|https://www.instructables.com/id/Self-sorting-Wooden-Coin-Bank/
-6|mechanical gears|to move the different parts|
-7|jumper wires|to connect components|
+5|Size sensor|to sort different sizes|https://www.instructables.com/id/Self-sorting-Wooden-Coin-Bank/
+6|Mechanical gears|to move the different parts|
+7|Jumper wires|to connect components|
 
 ## Mechanism of electrical components                    
 
