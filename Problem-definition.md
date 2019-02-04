@@ -28,16 +28,6 @@ Should it be semi-automatic or automatic?|It should be automatic|function
 Whether it should be color sensitive or size sensitive?|it should sense both color and size|Function
 
 
-  ## Information through basic survey and customer interaction
-
-  Observation and from lit.survey|requirement
-  -|-
-  Based on the thickness of the bangles|bangles should be at thickness of 1cm
-  Based on the cost of other sorting machine in the market|Cost of the machine should lie within the range of 3000-4000
-  Based on the other products in the market|machine should sort at least 2 bangles per minute
-
-
-
 ## List of design objectives:-
 1. Machine should be easy to use(Automatic).
 2. Machine must be affordable.
