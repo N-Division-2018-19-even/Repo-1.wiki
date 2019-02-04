@@ -92,6 +92,6 @@ Sort|1|1|1|***|3
   ## Revised problem definition(VERSION 1.3)
 
   Design a bangle sorting machine which should sort the bangle of 3 different colors and 3 different size and should store 
-  the sorted bangle of same color and same size at same place.machine should be within the given dimension and work 
+  the sorted bangle of same color and same size at same place.machine should be within the given dimension, i.e (1.5 ft,1.5 ft,1.5 ft) and work 
   continuously for  3 hours with electric supply. It should be automatic affordable and portable.
 
