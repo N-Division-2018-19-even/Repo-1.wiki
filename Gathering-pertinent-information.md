@@ -23,6 +23,9 @@ Color Sorter's working principle is according to the difference of the optical p
 ## Image of existing solution:
 ![color_sorter](https://user-images.githubusercontent.com/46945742/52101993-137a0800-2604-11e9-8a0a-ada216e860fb.jpg)
 
+
+ fig.1sorting machine[1]
+
 ## Information collected by various sources:
 | Sl.no |components/parts | mechanism/working principle identified | links |
 | :---: | :-----------------: | :------------------------------------: | :---:|
@@ -42,6 +45,9 @@ Color Sorter's working principle is according to the difference of the optical p
 
 
 ![arduino](https://user-images.githubusercontent.com/46950879/52070195-48577200-25a6-11e9-87be-e1fd8fb60ee9.PNG)
+
+
+fig.2 Arudino Uno[2]
 
 ## 2.Jumping wires:
 
