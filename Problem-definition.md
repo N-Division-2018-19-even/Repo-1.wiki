@@ -13,7 +13,7 @@
 |Questions|Answers|Category|
 |---------|-------|--------|
 |How much it costs?|it should be affordable|objective|
-Dose the machine is safe to use for workers of all age groups|Safe to use|Objective
+Does the machine is safe to use for workers of all age groups|Safe to use|Objective
 What should be the weight of the machine|It should be approximate 1-2 kg|objective 
 Who are going to use it?|Bangle manufactures and shop keepers|objective
 Whether the machine should be rugged in nature?|Yes,it should be rigid|objective
