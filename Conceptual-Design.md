@@ -1,1 +1,16 @@
 # Black box representation
+## User interaction and System behavior
+
+|User interaction|System behavior|
+|-|-|
+Switch on the machine|Checks whether the space is empty or not 
+Loading the bangles|Accept the bangles
+ ||Store the bangles
+Press the button to sort the bangles|Accept the bangles
+||Start sorting
+||Sense the bangles of different colors(Red,green,blue)
+||In single color, it sort bangles according to their sizes
+||Dispense the sorted bangles
+||Store the bangles according to their color and size
+||Gives notification for completion of the process to user
+|collect the bangles
