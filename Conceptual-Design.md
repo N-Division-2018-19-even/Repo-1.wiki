@@ -1,5 +1,5 @@
 # Black box representation
-## User interaction and System behavior
+# User interaction and System behavior
 
 |User interaction|System behavior|
 |-|-|
@@ -14,3 +14,8 @@ Press the button to sort the bangles|Accept the bangles
 ||Store the bangles according to their color and size
 ||Gives notification for completion of the process to user
 |collect the bangles
+
+# Main functions
+1.Loading bangles
+2.Sorting the bangles based on color and size
+3.Storing the sorted bangles
