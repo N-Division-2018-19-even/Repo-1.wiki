@@ -18,7 +18,7 @@ What should be the weight of the machine|It should be approximate 1-2 kg|objecti
 Who are going to use it?|Bangle manufactures and shop keepers|objective
 Whether the machine should be rugged in nature?|Yes,it should be rigid|objective
 How many colors of bangles should be sorted?|3 colors(red,blue & green).|constraint
-How many size of bangles should be sorted?|3 sizes(bangles with different diameters).|constraint
+How many size of bangles should be sorted?|2 sizes(bangles with different diameters).|constraint
 What is the maximum dimension of the machine expected?|1.5 ft * 1.5 ft * 1.5 ft|constraint
 How many hours you are going to use it per day?|3 hours continuously per day|Constraint
 what more feature do you like to add?|the machine should indicate completion of the process| function
@@ -58,7 +58,7 @@ Sort|1|1|1|***|3
 
 # Identify the constraints:
 1. machine should sort the bangles of the 3 colors
-1. machine should sort the bangles of 3 sizes
+1. machine should sort the bangles of 2 sizes
 1. machine should not exceed the given dimensions  (1.5 ft,1.5 ft,1.5 ft)
 1. machine should work continuously 3 hours per day
 
@@ -81,7 +81,8 @@ Sort|1|1|1|***|3
 
   ## Revised problem definition(VERSION 1.3)
 
-  Design a bangle sorting machine which should sort the bangle of 3 different colors and 3 different size and should store 
-  the sorted bangle of same color and same size at same place.machine should be within the given dimension, i.e (1.5 ft,1.5 ft,1.5 ft) and work 
-  continuously for  3 hours with electric supply. It should be automatic affordable and portable.
+  Design a bangle sorting machine which should sort the bangle of 3 different colors and 2 different size and should store 
+  the sorted bangle of same color and same size at same place.machine should be within the given dimension, i.e (1.5 
+  ft,1.5 ft,1.5 ft) and work continuously for  3 hours with electric supply. It should be automatic affordable and 
+  portable.
 
