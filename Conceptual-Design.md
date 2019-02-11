@@ -37,4 +37,7 @@ Press the button to sort the bangles|Accept the signal
 2. Sorting the bangles based on color and size
 3. Storing the sorted bangles
 
+# Functional Tree
+
+![Functional tree](https://user-images.githubusercontent.com/46945742/52580396-3e5b2c00-2e4e-11e9-864a-6b9fa984ad3d.png)
 
