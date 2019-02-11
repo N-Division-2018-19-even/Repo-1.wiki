@@ -1,4 +1,9 @@
 # Black box representation
+
+
+![black box](https://user-images.githubusercontent.com/46945742/52573234-b53cf880-2e3f-11e9-9a03-8796868d637c.png)
+
+
 # User interaction and System behavior
 
 |User interaction|System behavior|
