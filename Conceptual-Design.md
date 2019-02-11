@@ -8,14 +8,16 @@ Loading the bangles|Accept the bangles
  ||Store the bangles
 Press the button to sort the bangles|Accept the bangles
 ||Start sorting
+||Take the bangles one by one
 ||Sense the bangles of different colors(Red,green,blue)
-||In single color, it sort bangles according to their sizes
+||In single color, it sort bangles according to their sizes(bangles of two diameters)
+||Divert the bangles so that they fall into same category
 ||Dispense the sorted bangles
 ||Store the bangles according to their color and size
 ||Gives notification for completion of the process to user
 |collect the bangles
 
 # Main functions
-1.Loading bangles
-2.Sorting the bangles based on color and size
-3.Storing the sorted bangles
+1. Loading bangles
+2. Sorting the bangles based on color and size
+3. Storing the sorted bangles
