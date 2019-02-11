@@ -36,3 +36,5 @@ Press the button to sort the bangles|Accept the signal
 1. Loading bangles
 2. Sorting the bangles based on color and size
 3. Storing the sorted bangles
+
+
