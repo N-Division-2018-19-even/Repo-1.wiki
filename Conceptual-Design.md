@@ -6,7 +6,7 @@
 Switch on the machine|Checks whether the space is empty or not
 ||Indicates empty 
 Loading the bangles|Accept the bangles
- ||Store the bangles
+ ||Store the bangles randomly
 Press the button to sort the bangles|Accept the signal
 ||Start sorting
 ||Take the bangles one by one
