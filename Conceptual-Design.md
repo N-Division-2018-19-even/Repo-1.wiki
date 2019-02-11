@@ -3,10 +3,11 @@
 
 |User interaction|System behavior|
 |-|-|
-Switch on the machine|Checks whether the space is empty or not 
+Switch on the machine|Checks whether the space is empty or not
+||Indicates empty 
 Loading the bangles|Accept the bangles
  ||Store the bangles
-Press the button to sort the bangles|Accept the bangles
+Press the button to sort the bangles|Accept the signal
 ||Start sorting
 ||Take the bangles one by one
 ||Sense the bangles of different colors(Red,green,blue)
