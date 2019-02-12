@@ -41,7 +41,8 @@ Press the button to sort the bangles|Accept the signal
 
 # Functional Tree
 
-![Functional tree](https://user-images.githubusercontent.com/46945742/52580396-3e5b2c00-2e4e-11e9-864a-6b9fa984ad3d.png)
+
+![functional tree](https://user-images.githubusercontent.com/46945742/52647055-02859c80-2f0a-11e9-939f-d7e5a9a5124c.jpg)
 
 # Morphological chart
 
