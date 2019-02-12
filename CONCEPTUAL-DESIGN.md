@@ -11,7 +11,9 @@ Materials(Unsorted bangles)|Bangles of red color of size 1
 ||Bangles of blue color of size 2
 Data|Notification
 
-![black box](https://user-images.githubusercontent.com/46945742/52573234-b53cf880-2e3f-11e9-9a03-8796868d637c.png)
+
+![black box](https://user-images.githubusercontent.com/46945742/52645889-b33e6c80-2f07-11e9-9651-325214d79d29.jpg)
+
 
 # User interaction and System behavior
 
