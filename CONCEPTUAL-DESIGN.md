@@ -41,3 +41,14 @@ Press the button to sort the bangles|Accept the signal
 
 ![Functional tree](https://user-images.githubusercontent.com/46945742/52580396-3e5b2c00-2e4e-11e9-864a-6b9fa984ad3d.png)
 
+# Morphological chart
+
+|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
+|-|-|-|-|-|
+Indication|Buzzer|Bulb|Message|Vibration
+Sensing|IR sensor|Proximity sensor|Inductive sensor|Capacitive
+Storage|Compartment
+Command|Code|Pressing button
+Accept signal
+Taking bangles
+Dispensing
