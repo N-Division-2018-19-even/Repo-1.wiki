@@ -25,7 +25,7 @@ Loading the bangles|Accept the bangles
  ||Store the bangles randomly
 Press the button to sort the bangles|Accept the signal
 ||Start sorting
-||Take the bangles one by one
+||Takes the bangles one by one
 ||Sense the bangles of different colors(Red,green,blue)
 ||In single color, it sort bangles according to their sizes(bangles of two diameters)
 ||Divert the bangles so that they fall into same category
