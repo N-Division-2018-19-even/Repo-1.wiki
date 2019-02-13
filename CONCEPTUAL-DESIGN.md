@@ -52,4 +52,4 @@ Press the button to sort the bangles|Accept the signal
 Indication|Buzzer|Bulb|7-Segment Display|Vibration
 Sensing|IR sensor|Proximity sensor|Inductive sensor|Capacitive
 Storage|Compartment
-Command|Code|Pressing button
+Command|Code|Pressing button|speaker
