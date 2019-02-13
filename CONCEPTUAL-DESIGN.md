@@ -43,6 +43,15 @@ Press the button to sort the bangles|Accept the signal
 
 ![functional tree](https://user-images.githubusercontent.com/46945742/52647055-02859c80-2f0a-11e9-939f-d7e5a9a5124c.jpg)
 
+
+# Glass box
+
+
+
+![glass box](https://user-images.githubusercontent.com/46955745/52695115-a6665b00-2f91-11e9-8af0-942d4bcc586f.jpg)
+
+
+
 # Morphological chart
 
 |Functions|Mean 1|Mean 2|Mean 3|Mean 4|
