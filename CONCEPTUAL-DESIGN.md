@@ -53,6 +53,3 @@ Indication|Buzzer|Bulb|7-Segment Display|Vibration
 Sensing|IR sensor|Proximity sensor|Inductive sensor|Capacitive
 Storage|Compartment
 Command|Code|Pressing button
-Accept signal
-Taking bangles
-Dispensing
