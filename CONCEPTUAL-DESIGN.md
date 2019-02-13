@@ -48,7 +48,7 @@ Press the button to sort the bangles|Accept the signal
 
 |Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |-|-|-|-|-|
-Indication|Buzzer|Bulb|Message|Vibration
+Indication|Buzzer|Bulb|7-Segment Display|Vibration
 Sensing|IR sensor|Proximity sensor|Inductive sensor|Capacitive
 Storage|Compartment
 Command|Code|Pressing button
