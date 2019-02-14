@@ -46,7 +46,7 @@ Total|
 1|Loading sub system
 2|Processing(sorting) system
 3|Dispensing sub system
-4|
+4|Indication sub system
 
 ## Interaction details:
 Material Interaction: Solids,Liquids and Gases that from one subsystem to next.
