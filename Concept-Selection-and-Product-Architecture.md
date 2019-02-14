@@ -29,3 +29,42 @@ Use of standard parts|5
 Total|
 
 ### The Best concept selected is
+
+
+# Glass box representation
+
+# Identified Sub System list is :
+|SI.No|Sub System name|
+|-|-|
+1|Loading sub system
+2|Processing(sorting) system
+3|Dispensing sub system
+4|
+
+Interaction details:
+Material Interaction: Solids,Liquids and Gases that from one subsystem to next.
+Energy Interaction: Energies that must be transmitted or shielded between sub systems.
+Data Interaction: Signals(tactile,acoustic,electrical,visual,etc.)that must be processed from one sub system to the next.
+Spatial Interaction:Geometrical dimensions, degrees of freedom,tolerances and constraints that must be maintained between the sub systems.
+
+### Sub Systems 1
+||Sub System 2|Sub system 3|sub system 4|
+|-|-|-|-|
+Energy Interaction|
+Data Interaction|
+Material Interaction|
+Spatial Interaction|
+
+Explanation:
+
+
+Sub system 2
+||Sub system 1|sub System 3|Sub system 4|
+Energy Interaction|
+Data Interaction|
+Material interaction|
+Spatial Interaction|
+
+Explanation:
+
+
