@@ -60,3 +60,7 @@ Indication|Buzzer|Bulb|7-Segment Display|Vibration
 Sensing|IR sensor|Proximity sensor|Inductive sensor|Capacitive
 Storage|Compartment|box|bundles
 Command|Code|Pressing button|speaker|senors
+
+# Designs
+
+![design 1](https://user-images.githubusercontent.com/46945742/52800755-6ba01800-30a2-11e9-90cb-7f83df13018a.jpg)
