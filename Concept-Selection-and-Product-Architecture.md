@@ -41,7 +41,7 @@ Total|
 3|Dispensing sub system
 4|
 
-Interaction details:
+## Interaction details:
 Material Interaction: Solids,Liquids and Gases that from one subsystem to next.
 Energy Interaction: Energies that must be transmitted or shielded between sub systems.
 Data Interaction: Signals(tactile,acoustic,electrical,visual,etc.)that must be processed from one sub system to the next.
@@ -58,12 +58,33 @@ Spatial Interaction|
 Explanation:
 
 
-Sub system 2
+### Sub system 2
 ||Sub system 1|sub System 3|Sub system 4|
+|-|-|-|-|
 Energy Interaction|
 Data Interaction|
 Material interaction|
 Spatial Interaction|
+
+Explanation:
+
+### Sub System 3
+||Sub system 1|Sub system 2|Sub system 4|
+|-|-|-|-|
+Energy interaction|
+Data interaction|
+Material interaction|
+Spatial interaction|
+
+Explanation:
+
+### Sub System 4
+||Sub system 1|Sub system 2|Sub system 3|
+|-|-|-|-|
+Energy interaction|
+Data interaction|
+Material interaction|
+Spatial interaction|
 
 Explanation:
 
