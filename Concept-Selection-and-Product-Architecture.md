@@ -1,3 +1,10 @@
+# Conceptual Design
+
+Design 1:
+
+![design 1:](https://user-images.githubusercontent.com/46945742/52800755-6ba01800-30a2-11e9-90cb-7f83df13018a.jpg)
+
+
 # The identified and prioritized objectives
 1. Sort 
 2. Automatic
