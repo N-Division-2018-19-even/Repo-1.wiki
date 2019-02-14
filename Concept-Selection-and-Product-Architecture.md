@@ -14,3 +14,18 @@ Automatic|8
 Affordable|6
 Portability|6
 Use of standard parts|5
+
+# PUGH Chart
+
+|Objectives|Weightage|Design idea 1|Design idea 2|Design idea 3|Design idea 4|
+|-|-|-|-|-|-|
+Sort|9|
+Automatic|8
+Affordable|6
+Portability|6
+Use of standard parts|5
++score|
+-score|
+Total|
+
+The Best concept selected is
