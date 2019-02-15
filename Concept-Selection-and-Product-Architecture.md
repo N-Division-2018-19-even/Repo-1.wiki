@@ -7,7 +7,7 @@ Design 1:
 
 Design 2:
 
-![design 2](https://user-images.githubusercontent.com/46945742/52826664-cf98ff80-30e7-11e9-8ace-cbdd1e419b55.jpg)
+![](https://user-images.githubusercontent.com/46955745/52834201-a176e800-3106-11e9-875b-fbebeb150e26.jpeg)
 
 Design 3:
 
