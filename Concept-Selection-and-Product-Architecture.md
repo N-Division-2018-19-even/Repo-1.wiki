@@ -54,6 +54,8 @@ Total|
 
 # Glass box representation
 
+![glass box](https://user-images.githubusercontent.com/46945742/52830823-50f88e00-30f8-11e9-97cf-6ebd55cc4604.jpg)
+
 # Identified Sub System list is :
 |SI.No|Sub System name|
 |-|-|
