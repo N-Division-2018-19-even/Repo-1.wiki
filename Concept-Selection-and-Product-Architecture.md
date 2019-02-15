@@ -60,7 +60,7 @@ Total|
 |SI.No|Sub System name|
 |-|-|
 1|Loading sub system
-2|Process### ### ing(sorting) system
+2|Processing(sorting) system
 3|Dispensing sub system
 4|Indication sub system
 
@@ -73,9 +73,9 @@ Total|
 ### Sub Systems 1
 ||Sub System 2|Sub system 3|sub system 4|
 |-|-|-|-|
-Energy Interaction|
-Data Interaction|
-Material Interaction|
+Energy Interaction|1|1|1
+Data Interaction|1|0|0
+Material Interaction|1|1|0
 Spatial Interaction|
 
 Explanation:
