@@ -58,15 +58,15 @@ Total|
 |SI.No|Sub System name|
 |-|-|
 1|Loading sub system
-2|Processing(sorting) system
+2|Process### ### ing(sorting) system
 3|Dispensing sub system
 4|Indication sub system
 
 ## Interaction details:
-Material Interaction: Solids,Liquids and Gases that from one subsystem to next.
-Energy Interaction: Energies that must be transmitted or shielded between sub systems.
-Data Interaction: Signals(tactile,acoustic,electrical,visual,etc.)that must be processed from one sub system to the next.
-Spatial Interaction:Geometrical dimensions, degrees of freedom,tolerances and constraints that must be maintained between the sub systems.
+### Material Interaction: Solids,Liquids and Gases that from one subsystem to next.
+### Energy Interaction: Energies that must be transmitted or shielded between sub systems.
+### Data Interaction: Signals(tactile,acoustic,electrical,visual,etc.)that must be processed from one sub system to the next.
+### Spatial Interaction:Geometrical dimensions, degrees of freedom,tolerances and constraints that must be maintained between the sub systems.
 
 ### Sub Systems 1
 ||Sub System 2|Sub system 3|sub system 4|
