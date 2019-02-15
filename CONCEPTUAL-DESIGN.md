@@ -63,11 +63,18 @@ Storage|Compartment|box|bundles
 Command|Code|Pressing button|speaker|senors
 
 # Designs:
+Design 1
 
 ![](https://user-images.githubusercontent.com/46955745/52835637-45639200-310d-11e9-9feb-9269af73ff62.jpeg)
 
+Design 2:
+
 ![](https://user-images.githubusercontent.com/46955745/52835481-945cf780-310c-11e9-8b97-ab8a9af00ac2.jpeg)
 
+Design 3:
+
 ![](https://user-images.githubusercontent.com/46955745/52835214-8e1a4b80-310b-11e9-8ffb-197c7e747562.jpeg)
+
+Design 4:
 
 ![design 1](https://user-images.githubusercontent.com/46945742/52800755-6ba01800-30a2-11e9-90cb-7f83df13018a.jpg)
