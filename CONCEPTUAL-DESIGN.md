@@ -62,9 +62,9 @@ Sensing|IR sensor|Proximity sensor|Inductive sensor|Capacitive
 Storage|Compartment|box|bundles
 Command|Code|Pressing button|speaker|senors
 
-# Designs
+# Designs:
 
-![Design 1](https://user-images.githubusercontent.com/46945742/52826484-0f131c00-30e7-11e9-8e66-a4d430a1b5f4.jpg)
+![](https://user-images.githubusercontent.com/46955745/52835637-45639200-310d-11e9-9feb-9269af73ff62.jpeg)
 
 ![](https://user-images.githubusercontent.com/46955745/52835481-945cf780-310c-11e9-8b97-ab8a9af00ac2.jpeg)
 
