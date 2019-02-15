@@ -63,4 +63,6 @@ Command|Code|Pressing button|speaker|senors
 
 # Designs
 
+![Design 1](https://user-images.githubusercontent.com/46945742/52826484-0f131c00-30e7-11e9-8e66-a4d430a1b5f4.jpg)
+
 ![design 1](https://user-images.githubusercontent.com/46945742/52800755-6ba01800-30a2-11e9-90cb-7f83df13018a.jpg)
