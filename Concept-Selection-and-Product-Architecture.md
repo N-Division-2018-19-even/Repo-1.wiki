@@ -84,9 +84,9 @@ Explanation:
 ### Sub system 2
 ||Sub system 1|sub System 3|Sub system 4|
 |-|-|-|-|
-Energy Interaction|
-Data Interaction|
-Material interaction|
+Energy Interaction|1|1|1
+Data Interaction|1|0|0
+Material interaction|1|1|0
 Spatial Interaction|
 
 Explanation:
@@ -94,9 +94,9 @@ Explanation:
 ### Sub System 3
 ||Sub system 1|Sub system 2|Sub system 4|
 |-|-|-|-|
-Energy interaction|
-Data interaction|
-Material interaction|
+Energy interaction|1|1|1
+Data interaction|0|0|0|
+Material interaction|1|1|0
 Spatial interaction|
 
 Explanation:
