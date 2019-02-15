@@ -7,6 +7,14 @@ Design 1:
 
 Design 2:
 
+![design 2](https://user-images.githubusercontent.com/46945742/52826664-cf98ff80-30e7-11e9-8ace-cbdd1e419b55.jpg)
+
+Design 3:
+
+
+
+Design 4:
+
 
 ![design 1:](https://user-images.githubusercontent.com/46945742/52800755-6ba01800-30a2-11e9-90cb-7f83df13018a.jpg)
 
