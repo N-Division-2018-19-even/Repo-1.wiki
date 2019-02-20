@@ -78,7 +78,7 @@ Total|0|-20|0|28|18
 
 ### Sub Systems 1
 ||Sub System 2|
-|-|-|-|
+|-|-|
 Energy Interaction|1
 Data Interaction|1
 Material Interaction|1
