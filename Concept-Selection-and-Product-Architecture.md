@@ -49,7 +49,7 @@ Use of standard parts|5|+|D|-|0
 -score|0|-31|0|-5|-6
 Total|0|-20|0|18|28
 
-### The Best concept selected is Design 3
+### The Best concept selected is Design 4
 
 # Justification
 
@@ -81,6 +81,9 @@ Total|0|-20|0|18|28
 ### Energy Interaction: Energies that must be transmitted or shielded between sub systems.
 ### Data Interaction: Signals(tactile,acoustic,electrical,visual,etc.)that must be processed from one sub system to the next.
 ### Spatial Interaction:Geometrical dimensions, degrees of freedom,tolerances and constraints that must be maintained between the sub systems.
+
+
+# Functional tree Vs Component Hierarchy
 
 ![](https://user-images.githubusercontent.com/46945742/53088340-6c67fc80-352f-11e9-9b13-1de274d14da8.jpg)
 
