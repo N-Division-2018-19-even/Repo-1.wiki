@@ -60,7 +60,8 @@ Total|0|-20|0|18|28
 ||portability|-|the first design consist of much equipment’s and it is much heavy then the second design 
 ||use of standard parts|+|there are much parts in the first design comparative to second design 
 
-
+|Design idea No|objective|score given|Justification|
+|-|-|-|-|
 
 # Glass box representation
 
