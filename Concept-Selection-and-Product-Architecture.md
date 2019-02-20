@@ -45,11 +45,11 @@ Automatic|8|--|D|++|+
 Affordable|6|+|D|-|0
 Portability|6|-|D|0|+
 Use of standard parts|5|+|D|0|-
-+score|11|0|34|23
--score|-31|0|-6|-5
-Total|-20|0|28|18
++score|0|11|0|34|23
+-score|0|-31|0|-6|-5
+Total|0|-20|0|28|18
 
-### The Best concept selected is
+### The Best concept selected is Design 3
 
 
 # Glass box representation
