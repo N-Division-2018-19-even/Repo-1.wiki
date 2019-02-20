@@ -40,10 +40,10 @@ Use of standard parts|5
 
 |Objectives|Weightage|Design idea 1|Design idea 2|Design idea 3|Design idea 4|
 |-|-|-|-|-|-|
-Sort|9|
-Automatic|8
-Affordable|6
-Portability|6
+Sort|9|-|D|++|+
+Automatic|8|--|D|++|+
+Affordable|6|+|D|-|0
+Portability|6|-|D|0|+
 Use of standard parts|5
 +score|
 -score|
