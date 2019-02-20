@@ -56,10 +56,10 @@ Total|0|-20|0|18|28
 |Design idea no|objective|score given|justification|
 |-|-|-|-|
 1|sort|-| comparatively second design is more easier then the first one as in the second design bangles will fall easily then the one design 
-2|automatic| comparatively second design works much faster then the first design 
-3|affordable|the equipment of the first design costs less then the second design 
-4|portability|the first design consist of much equipment’s and it is much heavy then the second design 
-5|use of standard parts|there are much parts in the first design comparative to second design 
+2|automatic|—-|comparatively second design works much faster then the first design 
+3|affordable|+|the equipment of the first design costs less then the second design 
+4|portability|-|the first design consist of much equipment’s and it is much heavy then the second design 
+5|use of standard parts|+|there are much parts in the first design comparative to second design 
 
 # Glass box representation
 
