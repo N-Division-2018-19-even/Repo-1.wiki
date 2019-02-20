@@ -85,7 +85,8 @@ Data Interaction|1|0
 Material Interaction|1|1
 Spatial Interaction|1|0
 
-Explanation:There will be the energy interaction between the loading and proceeding sub system. Based on the data given to 
+### Explanation:
+There will be the energy interaction between the loading and proceeding sub system. Based on the data given to 
 the loading system,the materials are transferred to the processing system where the materials are sorted.Hence there will be materials(bangles) transaction between the loading and processing subsystem. And the two systems are physically attached.There will not be either material transfer or physical attachment between loading and dispensing subsystems.
 
 
@@ -97,7 +98,8 @@ Data Interaction|1|0
 Material interaction|1|1
 Spatial Interaction|1|1
 
-Explanation:
+### Explanation:
+Based on the data provided by the loading system, the processing system take the bangles and sort them according to their color and shape
 
 ### Sub System 3
 ||Sub system 1|Sub system 2|
