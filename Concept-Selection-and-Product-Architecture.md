@@ -86,19 +86,7 @@ Spatial Interaction|1
 
 ### Explanation:
 The bangles sorted based on the sizes are then passed to next subsystem where the bangles are sorted according to their 
-colors and stored. Hence there will be material interaction between two subsystems. The two subsystems are physically attached.And according to the data provided to the storing and  size sorting system the materials are used to work further.
-
-
-### Sub system 2
-||Sub system 1|
-|-|-|
-Energy Interaction|1
-Data Interaction|1
-Material interaction|1
-Spatial Interaction|1
-
-### Explanation:
-Based on the data provided by the loading system, the processing system take the bangles and sort them according to their color and shape. Then the processing system gives the data for the diverting and dispensing materials.Hence there will be data interaction among loading, processing and dispensing systems. Processing subsystem is physically attached to loading as well as dispensing subsystem. The materials that are collected from loading subsystem are then dispensed out. So there  will be material transfer.
+colors and stored. Hence there will be material interaction between two subsystems. The two subsystems are physically attached.And according to the data provided to the storing and  size sorting system the materials are used to work further
 
 
 
