@@ -44,7 +44,7 @@ Sort|9|-|D|++|+
 Automatic|8|--|D|++|+
 Affordable|6|+|D|-|0
 Portability|6|-|D|0|+
-Use of standard parts|5
+Use of standard parts|5|+|D|0|-
 +score|
 -score|
 Total|
