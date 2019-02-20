@@ -72,7 +72,7 @@ Total|
 
 ### Sub Systems 1
 ||Sub System 2|Sub system 3|
-|-|-|-|-|
+|-|-|-|
 Energy Interaction|1|1
 Data Interaction|1|0
 Material Interaction|1|1
@@ -83,7 +83,7 @@ Explanation:
 
 ### Sub system 2
 ||Sub system 1|sub System 3|
-|-|-|-|-|
+|-|-|-|
 Energy Interaction|1|1
 Data Interaction|1|0
 Material interaction|1|1
@@ -93,7 +93,7 @@ Explanation:
 
 ### Sub System 3
 ||Sub system 1|Sub system 2|
-|-|-|-|-|
+|-|-|-|
 Energy interaction|1|1
 Data interaction|0|0|
 Material interaction|1|1
