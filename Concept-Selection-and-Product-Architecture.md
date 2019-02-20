@@ -51,6 +51,11 @@ Total|0|-20|0|28|18
 
 ### The Best concept selected is Design 3
 
+# Justification
+
+|Design idea no|objective|score given|justification|
+|-|-|-|-|
+1|sort|-|
 
 # Glass box representation
 
