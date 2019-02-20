@@ -64,7 +64,9 @@ Total|0|-20|0|18|28
 
 |Design idea No|objective|score given|Justification|
 |-|-|-|-|
-3|sort|
+3|sort|Design three is better then design two it’s sorts faster then design two 
+||automatic|+|
+
 
 |Design idea No|objective|score given|Justification|
 |-|-|-|-|
