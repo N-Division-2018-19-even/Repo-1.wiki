@@ -47,9 +47,9 @@ Press the button to sort the bangles|Accept the signal
 
 # Glass box
 
+![](https://user-images.githubusercontent.com/46945742/53076048-b2639700-3514-11e9-8603-801d16e06e52.jpg)
 
 
-![glass box](https://user-images.githubusercontent.com/46955745/52695115-a6665b00-2f91-11e9-8af0-942d4bcc586f.jpg)
 
 
 
