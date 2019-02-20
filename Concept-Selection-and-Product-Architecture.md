@@ -66,7 +66,7 @@ Total|0|-20|0|18|28
 ||automatic|++|comparatively this device is more faster then design four
 ||affordable|-|cost is greater then that of referred one
 ||portability|0| on comparing with design two it’s of same weight(design four)
-||use of standard parts|allmost the same parts are used in design four
+||use of standard parts|0|allmost the same parts are used in design four
 
 # Glass box representation
 
