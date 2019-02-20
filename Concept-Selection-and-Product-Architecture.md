@@ -62,7 +62,7 @@ Total|
 1|Loading sub system
 2|Processing(sorting) system
 3|Dispensing sub system
-4|Indication sub system
+
 
 ## Interaction details:
 ### Material Interaction: Solids,Liquids and Gases that from one subsystem to next.
@@ -71,44 +71,36 @@ Total|
 ### Spatial Interaction:Geometrical dimensions, degrees of freedom,tolerances and constraints that must be maintained between the sub systems.
 
 ### Sub Systems 1
-||Sub System 2|Sub system 3|sub system 4|
+||Sub System 2|Sub system 3|
 |-|-|-|-|
-Energy Interaction|1|1|1
-Data Interaction|1|0|0
-Material Interaction|1|1|0
+Energy Interaction|1|1
+Data Interaction|1|0
+Material Interaction|1|1
 Spatial Interaction|
 
 Explanation:
 
 
 ### Sub system 2
-||Sub system 1|sub System 3|Sub system 4|
+||Sub system 1|sub System 3|
 |-|-|-|-|
-Energy Interaction|1|1|1
-Data Interaction|1|0|0
-Material interaction|1|1|0
+Energy Interaction|1|1
+Data Interaction|1|0
+Material interaction|1|1
 Spatial Interaction|
 
 Explanation:
 
 ### Sub System 3
-||Sub system 1|Sub system 2|Sub system 4|
+||Sub system 1|Sub system 2|
 |-|-|-|-|
-Energy interaction|1|1|1
-Data interaction|0|0|0|
-Material interaction|1|1|0
+Energy interaction|1|1
+Data interaction|0|0|
+Material interaction|1|1
 Spatial interaction|
 
 Explanation:
 
-### Sub System 4
-||Sub system 1|Sub system 2|Sub system 3|
-|-|-|-|-|
-Energy interaction|
-Data interaction|
-Material interaction|
-Spatial interaction|
 
-Explanation:
 
 
