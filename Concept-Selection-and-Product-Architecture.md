@@ -78,7 +78,9 @@ Total|0|-20|0|18|28
 
 # Glass box representation
 
-![](https://user-images.githubusercontent.com/46945742/53075719-e12d3d80-3513-11e9-913c-fcae3cedf68c.jpg)
+![](https://user-images.githubusercontent.com/46945742/53102084-07250300-3551-11e9-9aa5-0d85e9baaeaa.jpg)
+
+
 
 
 
