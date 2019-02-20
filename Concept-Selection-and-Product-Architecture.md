@@ -82,6 +82,8 @@ Total|0|-20|0|18|28
 ### Data Interaction: Signals(tactile,acoustic,electrical,visual,etc.)that must be processed from one sub system to the next.
 ### Spatial Interaction:Geometrical dimensions, degrees of freedom,tolerances and constraints that must be maintained between the sub systems.
 
+![](https://user-images.githubusercontent.com/46945742/53088340-6c67fc80-352f-11e9-9b13-1de274d14da8.jpg)
+
 ### Sub Systems 1
 ||Sub System 2|
 |-|-|
