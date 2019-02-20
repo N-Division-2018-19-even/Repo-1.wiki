@@ -60,9 +60,15 @@ Total|0|-20|0|18|28
 ||portability|-|the first design consist of much equipment’s and it is much heavy then the second design 
 ||use of standard parts|+|there are much parts in the first design comparative to second design 
 
+
+
 |Design idea No|objective|score given|Justification|
 |-|-|-|-|
-3|sort|++|the process is faster ,it sorts the bangles soon comparative to design four
+3|sort|
+
+|Design idea No|objective|score given|Justification|
+|-|-|-|-|
+4|sort|++|the process is faster ,it sorts the bangles soon comparative to design four
 ||automatic|++|comparatively this device is more faster then design four
 ||affordable|-|cost is greater then that of referred one
 ||portability|0| on comparing with design two it’s of same weight(design four)
@@ -103,6 +109,5 @@ Spatial Interaction|1
 ### Explanation:
 The bangles sorted based on the sizes are then passed to next subsystem where the bangles are sorted according to their 
 colors and stored. Hence there will be material interaction between two subsystems. The two subsystems are physically attached.And according to the data provided to the storing and  size sorting system the materials are used to work further
-
 
 
