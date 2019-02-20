@@ -40,14 +40,14 @@ Use of standard parts|5
 
 |Objectives|Weightage|Design idea 1|Design idea 2|Design idea 3|Design idea 4|
 |-|-|-|-|-|-|
-Sort|9|-|D|++|+
-Automatic|8|--|D|++|+
-Affordable|6|+|D|-|0
-Portability|6|-|D|0|+
-Use of standard parts|5|+|D|0|-
-+score|0|11|0|34|23
--score|0|-31|0|-6|-5
-Total|0|-20|0|28|18
+Sort|9|-|D|+|++
+Automatic|8|--|D|+|++
+Affordable|6|+|D|0|-
+Portability|6|-|D|+|0
+Use of standard parts|5|+|D|-|0
++score|0|11|0|23|34
+-score|0|-31|0|-5|-6
+Total|0|-20|0|18|28
 
 ### The Best concept selected is Design 3
 
