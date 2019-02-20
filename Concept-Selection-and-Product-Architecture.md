@@ -78,7 +78,7 @@ Total|
 Energy Interaction|1|1
 Data Interaction|1|0
 Material Interaction|1|1
-Spatial Interaction|
+Spatial Interaction|1|0
 
 Explanation:
 
@@ -89,7 +89,7 @@ Explanation:
 Energy Interaction|1|1
 Data Interaction|1|0
 Material interaction|1|1
-Spatial Interaction|
+Spatial Interaction|1|1
 
 Explanation:
 
@@ -99,7 +99,7 @@ Explanation:
 Energy interaction|1|1
 Data interaction|0|0|
 Material interaction|1|1
-Spatial interaction|
+Spatial interaction|0|1
 
 Explanation:
 
