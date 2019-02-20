@@ -99,7 +99,7 @@ Material interaction|1|1
 Spatial Interaction|1|1
 
 ### Explanation:
-Based on the data provided by the loading system, the processing system take the bangles and sort them according to their color and shape
+Based on the data provided by the loading system, the processing system take the bangles and sort them according to their color and shape. Then the processing system gives the data for the diverting and dispensing materials.Hence there will be data interaction among loading, processing and dispensing systems. Processing subsystem is physically attached to loading as well as dispensing subsystem. The materials that are collected from loading subsystem are then dispensed out. So there  will be material transfer.
 
 ### Sub System 3
 ||Sub system 1|Sub system 2|
