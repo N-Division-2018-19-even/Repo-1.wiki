@@ -55,7 +55,8 @@ Total|0|-20|0|18|28
 
 |Design idea no|objective|score given|justification|
 |-|-|-|-|
-1|sort|-| comparatively second design is more easier then the first one as in the second design bangles will fall easily then the one design ||automatic|—-|comparatively second design works much faster then the first design 
+1|sort|-| comparatively second design is more easier then the first one as in the second design bangles will fall easily then the one design 
+||automatic|—-|comparatively second design works much faster then the first design 
 ||affordable|+|the equipment of the first design costs less then the second design 
 ||portability|-|the first design consist of much equipment’s and it is much heavy then the second design 
 ||use of standard parts|+|there are much parts in the first design comparative to second design 
