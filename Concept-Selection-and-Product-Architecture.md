@@ -64,9 +64,11 @@ Total|0|-20|0|18|28
 
 |Design idea No|objective|score given|Justification|
 |-|-|-|-|
-3|sort|Design three is better then design two it’s sorts faster then design two 
-||automatic|+|
-
+3|sort|+|Design three is better then design two it’s sorts faster then design two 
+||automatic|+|comparatively this design three is more faster then compare to design two
+||affordable|0|no comparing with design two the price is all most same 
+||portability|+|comparatively the design three consist of less equipment compare to design four
+||use of standard parts|-|there are no much parts in design three when compared with design two
 
 |Design idea No|objective|score given|Justification|
 |-|-|-|-|
