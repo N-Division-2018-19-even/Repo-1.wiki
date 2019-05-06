@@ -1,5 +1,10 @@
 ##sub system name
 ### storage of sorted bangles
+## Fabrication plans
+cutting of foam sheet
+Acrylic sheet cutting
+## Interaction aspect details
+
 ## Program
 void setup()
 {  
