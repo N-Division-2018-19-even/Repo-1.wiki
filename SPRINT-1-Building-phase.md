@@ -1,8 +1,14 @@
 ##sub system name
 ### storage of sorted bangles
 ## Fabrication plans
-cutting of foam sheet
-Acrylic sheet cutting
+
+Part|off-the shelf /custom made or hand crafted part|Type of material|Fabrication process needed|Approximate time needed for fabrication|
+-|-|-|-|-|
+1|-|plywood|drilling|2 min|
+2|-|foam sheet|drilling and cutting|5 min|
+3|-|acrylic sheet|laser cutting|30 min|
+4|-|pipe rods|creating hole using lathe machine|10 min|
+
 ## Interaction aspect details
 
 ## Program
