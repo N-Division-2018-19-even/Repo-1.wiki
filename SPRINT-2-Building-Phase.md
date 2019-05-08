@@ -1,9 +1,12 @@
 ## subsystem name
-sorting of bangles (based on color and size)
+### sorting of bangles (based on color and size)
 ## Fabrication plan
 
 Part|off-the shelf /custom made or hand crafted part|Type of material|Fabrication process needed|Approximate time needed for fabrication|
 -|-|-|-|-|
+1|-|wood|cutting|5 min|
+2|-|foam sheet|cutting|3 min|
+3|-|pvc pipe|cutting|2 min|
 # Interaction aspect details
 ### Sub Systems 2
 ||Sub System 1|
