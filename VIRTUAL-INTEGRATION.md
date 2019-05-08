@@ -15,3 +15,7 @@ Sl.no|Part name|Material with which the part is made up of|quantity required|fab
 7|rack and pinion|-|1|-|
 8|dc motor|-|1|-|
 9|relay module|-|1|-|
+10|base|plywood|40 cm * 80 cm|-|
+11|dc motor|-|1|-|
+12|relay module|-|1|-|
+13|support for conveyer|acrylic sheet|45 cm * 8 cm|laser cutting|
