@@ -2,6 +2,8 @@
 sorting of bangles (based on color and size)
 ## Fabrication plan
 
+Part|off-the shelf /custom made or hand crafted part|Type of material|Fabrication process needed|Approximate time needed for fabrication|
+-|-|-|-|-|
 # Interaction aspect details
 ### Sub Systems 2
 ||Sub System 1|
