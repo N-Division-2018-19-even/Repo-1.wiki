@@ -10,6 +10,17 @@ Part|off-the shelf /custom made or hand crafted part|Type of material|Fabricatio
 4|-|pipe rods|creating hole using lathe machine|10 min|
 
 ## Interaction aspect details
+### Sub Systems 1
+||Sub System 2|
+|-|-|
+Energy Interaction|1
+Data Interaction|1
+Material Interaction|1
+Spatial Interaction|1
+
+### Explanation:
+The bangles sorted based on the sizes are then passed to next subsystem where the bangles are sorted according to their 
+colors and stored. Hence there will be material interaction between two subsystems. The two subsystems are physically attached.And according to the data provided to the storing and  size sorting system the materials are used to work further
 
 
 ## Program
