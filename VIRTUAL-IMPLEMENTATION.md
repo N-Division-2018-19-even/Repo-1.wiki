@@ -1,5 +1,13 @@
+# SUB SYSTEM 1
 ##  circuit of subsystem 1:
 ![](https://user-images.githubusercontent.com/46945742/56779922-d1bfbe80-67fa-11e9-9c18-20d4a27cc665.png)
+## Bill of materials
+Sl.no|Part name|Material with which the part is made up of|quantity required|fabrication process if needed|
+-|-|-|-|-|
+1|base|plywood|40 cm * 80 cm|-|
+2|dc motor|-|1|-|
+3|relay module|-|1|-|
+4|support for conveyer|acrylic sheet|45 cm * 8 cm|laser cutting|
 # SUB SYSTEM 2
 ## Flow chart of subsystem 2:
 ![](https://user-images.githubusercontent.com/46945742/56781588-53b2e600-6801-11e9-9f5e-db4cd1e246a7.png)
